@@ -79,4 +79,5 @@ ehthumbs.db
 Thumbs.db
 
 # Large asset files (if needed, use Git LFS instead)
-# Assets/NotoSansJP-Regular SDF.asset
+Assets/NotoSansJP-Regular SDF.asset
+Assets/NotoSansJP-Regular SDF.asset.meta
